@@ -48,6 +48,10 @@
                         Felsäker kontolivscykelhantering och GDPR-efterlevnad hanteras med Keycloaks workflow och skriptet 
                         <a href="https://gitlab.com/lnu-ub/cleaner-bot" target="_blank" rel="noopener noreferrer">cleaner-bot (öppen källkod) &rarr;</a>
                     </p>
+                    <p>
+                        Uppgraderingar sker med en egen pipeline: varje release testas lokalt mot en tvättad kopia av produktionsdatabasen, inklusive migreringen, och bytet görs med backup och rollback.
+                        <a href="https://github.com/jnylin/keycloak-upgrade-pipeline" target="_blank" rel="noopener noreferrer">keycloak-upgrade-pipeline (öppen källkod) &rarr;</a>
+                    </p>
                 </article>
 
                 <article class="project-card">
